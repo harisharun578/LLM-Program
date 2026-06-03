@@ -1,0 +1,9 @@
+PID	fever	cough	loss_of_sense	Body_Pain	breathing_issue	covid_diagnosis
+P001	Yes	Yes	Yes	Yes	Yes	Positive
+P002	Yes	Yes	No	Yes	No	Positive
+P003	No	Yes	Yes	Yes	No	Positive
+P004	Yes	No	Yes	No	No	Positive
+P005	No	Yes	No	Yes	No	Negative
+P006	No	No	No	Yes	No	Negative
+P007	Yes	No	No	No	No	Negative
+P008	No	No	No	No	No	Negative
